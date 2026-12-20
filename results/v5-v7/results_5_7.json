@@ -1,0 +1,280 @@
+{
+  "doc2": {
+    "n": 512,
+    "groups": 140,
+    "valid": 440,
+    "conflicts": 175,
+    "methods": {
+      "low": {
+        "correct": 400,
+        "accuracy": 0.78125,
+        "fix": 0,
+        "harm": 0,
+        "tokens": 264872,
+        "calls": 512,
+        "anls": 0.8711375751602201
+      },
+      "center": {
+        "correct": 162,
+        "accuracy": 0.31640625,
+        "fix": 18,
+        "harm": 256,
+        "tokens": 260218,
+        "calls": 512,
+        "anls": 0.38031431376920893
+      },
+      "crop": {
+        "correct": 355,
+        "accuracy": 0.693359375,
+        "fix": 37,
+        "harm": 82,
+        "tokens": 525090,
+        "calls": 1024,
+        "anls": 0.7598625243021688
+      },
+      "high": {
+        "correct": 438,
+        "accuracy": 0.85546875,
+        "fix": 51,
+        "harm": 13,
+        "tokens": 522032,
+        "calls": 512,
+        "anls": 0.9117254548585421
+      },
+      "confidence": {
+        "correct": 413,
+        "accuracy": 0.806640625,
+        "fix": 32,
+        "harm": 19,
+        "tokens": 789962,
+        "calls": 1536,
+        "anls": 0.8684508112067065
+      }
+    },
+    "crop-center": {
+      "net": 193,
+      "wins": 208,
+      "losses": 15,
+      "ci": [
+        0.32754824007800043,
+        0.42579745622816373
+      ]
+    },
+    "crop-high": {
+      "net": -83,
+      "wins": 20,
+      "losses": 103,
+      "ci": [
+        -0.2049471954286442,
+        -0.12104133444572347
+      ]
+    }
+  },
+  "doc3": {
+    "n": 384,
+    "groups": 154,
+    "valid": 340,
+    "conflicts": 130,
+    "methods": {
+      "low": {
+        "correct": 300,
+        "accuracy": 0.78125,
+        "fix": 0,
+        "harm": 0,
+        "tokens": 198294,
+        "calls": 384,
+        "anls": 0.907697860589071
+      },
+      "center": {
+        "correct": 103,
+        "accuracy": 0.2682291666666667,
+        "fix": 13,
+        "harm": 210,
+        "tokens": 195585,
+        "calls": 384,
+        "anls": 0.35450630194184746
+      },
+      "crop": {
+        "correct": 266,
+        "accuracy": 0.6927083333333334,
+        "fix": 31,
+        "harm": 65,
+        "tokens": 393879,
+        "calls": 768,
+        "anls": 0.7923114879882229
+      },
+      "high": {
+        "correct": 329,
+        "accuracy": 0.8567708333333334,
+        "fix": 40,
+        "harm": 11,
+        "tokens": 391151,
+        "calls": 384,
+        "anls": 0.9408986253863539
+      },
+      "confidence": {
+        "correct": 303,
+        "accuracy": 0.7890625,
+        "fix": 22,
+        "harm": 19,
+        "tokens": 592173,
+        "calls": 1152,
+        "anls": 0.8979353166124352
+      },
+      "base": {
+        "correct": 319,
+        "accuracy": 0.8307291666666666,
+        "fix": 24,
+        "harm": 5,
+        "tokens": 858653,
+        "calls": 1412,
+        "anls": 0.9240356104354289
+      },
+      "lora": {
+        "correct": 319,
+        "accuracy": 0.8307291666666666,
+        "fix": 24,
+        "harm": 5,
+        "tokens": 858653,
+        "calls": 1412,
+        "anls": 0.9240356104354289
+      }
+    },
+    "crop-center": {
+      "net": 163,
+      "wins": 178,
+      "losses": 15,
+      "ci": [
+        0.35410214249367733,
+        0.48843206235047626
+      ]
+    },
+    "crop-high": {
+      "net": -63,
+      "wins": 11,
+      "losses": 74,
+      "ci": [
+        -0.2118242512187981,
+        -0.11944444444444445
+      ]
+    },
+    "lora-base": {
+      "net": 0,
+      "wins": 0,
+      "losses": 0,
+      "ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "lora-high": {
+      "net": -10,
+      "wins": 14,
+      "losses": 24,
+      "ci": [
+        -0.05977325790229885,
+        0.005682222869722864
+      ]
+    }
+  },
+  "chart5": {
+    "n": 256,
+    "groups": 253,
+    "valid": 231,
+    "conflicts": 187,
+    "methods": {
+      "low": {
+        "correct": 236,
+        "accuracy": 0.921875,
+        "fix": 0,
+        "harm": 0,
+        "tokens": 131250,
+        "calls": 256
+      },
+      "center": {
+        "correct": 45,
+        "accuracy": 0.17578125,
+        "fix": 1,
+        "harm": 192,
+        "tokens": 131133,
+        "calls": 256
+      },
+      "crop": {
+        "correct": 86,
+        "accuracy": 0.3359375,
+        "fix": 3,
+        "harm": 153,
+        "tokens": 262383,
+        "calls": 512
+      },
+      "high": {
+        "correct": 236,
+        "accuracy": 0.921875,
+        "fix": 3,
+        "harm": 3,
+        "tokens": 262830,
+        "calls": 256
+      },
+      "confidence": {
+        "correct": 223,
+        "accuracy": 0.87109375,
+        "fix": 1,
+        "harm": 14,
+        "tokens": 393633,
+        "calls": 768
+      },
+      "base": {
+        "correct": 211,
+        "accuracy": 0.82421875,
+        "fix": 1,
+        "harm": 26,
+        "tokens": 776933,
+        "calls": 1142
+      },
+      "lora": {
+        "correct": 210,
+        "accuracy": 0.8203125,
+        "fix": 1,
+        "harm": 27,
+        "tokens": 776933,
+        "calls": 1142
+      }
+    },
+    "crop-center": {
+      "net": 41,
+      "wins": 56,
+      "losses": 15,
+      "ci": [
+        0.09803921568627451,
+        0.21875
+      ]
+    },
+    "crop-high": {
+      "net": -150,
+      "wins": 3,
+      "losses": 153,
+      "ci": [
+        -0.6484375,
+        -0.5232558139534884
+      ]
+    },
+    "lora-base": {
+      "net": -1,
+      "wins": 0,
+      "losses": 1,
+      "ci": [
+        -0.011811023622047244,
+        0.0
+      ]
+    },
+    "lora-high": {
+      "net": -26,
+      "wins": 2,
+      "losses": 28,
+      "ci": [
+        -0.14453125,
+        -0.06274509803921569
+      ]
+    }
+  }
+}

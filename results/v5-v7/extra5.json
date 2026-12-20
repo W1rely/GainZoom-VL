@@ -1,0 +1,57 @@
+{
+  "doc2": {
+    "n": 512,
+    "recovered": 69,
+    "fixed": 384,
+    "fixed_minus_original": {
+      "net": 29,
+      "ci": [
+        0.032989690721649485,
+        0.08139595572170705
+      ]
+    },
+    "tokens": 525090
+  },
+  "doc3": {
+    "n": 384,
+    "recovered": 44,
+    "shuffled": 103,
+    "fixed_minus_shuffled": {
+      "net": 182,
+      "ci": [
+        0.41492311792684927,
+        0.5294152412738145
+      ]
+    },
+    "fixed": 285,
+    "fixed_minus_original": {
+      "net": 19,
+      "ci": [
+        0.027093596059113302,
+        0.07506702412868632
+      ]
+    },
+    "tokens": 393879
+  },
+  "chart5": {
+    "n": 256,
+    "recovered": 0,
+    "shuffled": 58,
+    "fixed_minus_shuffled": {
+      "net": 28,
+      "ci": [
+        0.0546875,
+        0.1640625
+      ]
+    },
+    "fixed": 86,
+    "fixed_minus_original": {
+      "net": 0,
+      "ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "tokens": 262383
+  }
+}

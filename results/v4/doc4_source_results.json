@@ -1,0 +1,376 @@
+{
+  "raw": 892,
+  "n": 790,
+  "docs": 177,
+  "low": 523,
+  "high": 680,
+  "disagree": 254,
+  "low_anls": 0.8137679956381063,
+  "high_anls": 0.9266772203932595,
+  "25": {
+    "confidence": {
+      "queries": 197,
+      "veto": 0,
+      "fixes": 99,
+      "harms": 4,
+      "correct": 618,
+      "accuracy": 0.7822784810126582,
+      "anls": 0.8912600867332819,
+      "tokens": 400620,
+      "calls": 987,
+      "delta_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "equal_tokens": {
+      "queries": 338,
+      "veto": 0,
+      "fixes": 139,
+      "harms": 6,
+      "correct": 656,
+      "accuracy": 0.830379746835443,
+      "anls": 0.9155001166485192,
+      "tokens": 543972,
+      "calls": 1128,
+      "delta_ci": [
+        0.0324180642952205,
+        0.0648513590101396
+      ]
+    },
+    "v3": {
+      "queries": 197,
+      "veto": 2,
+      "fixes": 99,
+      "harms": 4,
+      "correct": 618,
+      "accuracy": 0.7822784810126582,
+      "anls": 0.8904162048767419,
+      "tokens": 400620,
+      "calls": 987,
+      "delta_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "evidence": {
+      "queries": 197,
+      "veto": 5,
+      "fixes": 97,
+      "harms": 4,
+      "correct": 616,
+      "accuracy": 0.779746835443038,
+      "anls": 0.8886693694337038,
+      "tokens": 544982,
+      "calls": 1273,
+      "delta_ci": [
+        -0.006729929181583215,
+        0.0
+      ]
+    },
+    "up": {
+      "queries": 197,
+      "veto": 10,
+      "fixes": 96,
+      "harms": 3,
+      "correct": 616,
+      "accuracy": 0.779746835443038,
+      "anls": 0.8878254875771637,
+      "tokens": 545979,
+      "calls": 1130,
+      "delta_ci": [
+        -0.007821265468742034,
+        0.0024154589371980675
+      ]
+    },
+    "require_high": {
+      "queries": 197,
+      "veto": 36,
+      "fixes": 84,
+      "harms": 3,
+      "correct": 604,
+      "accuracy": 0.7645569620253164,
+      "anls": 0.8751266428819201,
+      "tokens": 544982,
+      "calls": 1273,
+      "delta_ci": [
+        -0.028497489582731413,
+        -0.008225455950292166
+      ]
+    },
+    "blind": {
+      "queries": 197,
+      "veto": 0,
+      "fixes": 99,
+      "harms": 4,
+      "correct": 618,
+      "accuracy": 0.7822784810126582,
+      "anls": 0.8912600867332819,
+      "tokens": 400620,
+      "calls": 987,
+      "delta_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "visual": {
+      "queries": 197,
+      "veto": 0,
+      "fixes": 99,
+      "harms": 4,
+      "correct": 618,
+      "accuracy": 0.7822784810126582,
+      "anls": 0.8912600867332819,
+      "tokens": 544982,
+      "calls": 1273,
+      "delta_ci": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "50": {
+    "confidence": {
+      "queries": 395,
+      "veto": 0,
+      "fixes": 149,
+      "harms": 6,
+      "correct": 666,
+      "accuracy": 0.8430379746835444,
+      "anls": 0.9199643422978521,
+      "tokens": 602133,
+      "calls": 1185,
+      "delta_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "equal_tokens": {
+      "queries": 614,
+      "veto": 0,
+      "fixes": 166,
+      "harms": 9,
+      "correct": 680,
+      "accuracy": 0.8607594936708861,
+      "anls": 0.927626587481867,
+      "tokens": 825017,
+      "calls": 1404,
+      "delta_ci": [
+        0.006765899864682003,
+        0.029891304347826088
+      ]
+    },
+    "v3": {
+      "queries": 395,
+      "veto": 7,
+      "fixes": 147,
+      "harms": 6,
+      "correct": 664,
+      "accuracy": 0.8405063291139241,
+      "anls": 0.9164180292578681,
+      "tokens": 602133,
+      "calls": 1185,
+      "delta_ci": [
+        -0.008275862068965517,
+        0.0
+      ]
+    },
+    "evidence": {
+      "queries": 395,
+      "veto": 12,
+      "fixes": 145,
+      "harms": 4,
+      "correct": 664,
+      "accuracy": 0.8405063291139241,
+      "anls": 0.9164217920211245,
+      "tokens": 825293,
+      "calls": 1627,
+      "delta_ci": [
+        -0.009079118028534372,
+        0.003718051525461431
+      ]
+    },
+    "up": {
+      "queries": 395,
+      "veto": 15,
+      "fixes": 144,
+      "harms": 4,
+      "correct": 663,
+      "accuracy": 0.839240506329114,
+      "anls": 0.9153123729037108,
+      "tokens": 826864,
+      "calls": 1406,
+      "delta_ci": [
+        -0.010563846039198152,
+        0.002544610298050274
+      ]
+    },
+    "require_high": {
+      "queries": 395,
+      "veto": 59,
+      "fixes": 128,
+      "harms": 3,
+      "correct": 648,
+      "accuracy": 0.8202531645569621,
+      "anls": 0.8941723294993588,
+      "tokens": 825293,
+      "calls": 1627,
+      "delta_ci": [
+        -0.03576261139726923,
+        -0.011069770709992117
+      ]
+    },
+    "blind": {
+      "queries": 395,
+      "veto": 0,
+      "fixes": 149,
+      "harms": 6,
+      "correct": 666,
+      "accuracy": 0.8430379746835444,
+      "anls": 0.9199643422978521,
+      "tokens": 602133,
+      "calls": 1185,
+      "delta_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "visual": {
+      "queries": 395,
+      "veto": 0,
+      "fixes": 149,
+      "harms": 6,
+      "correct": 666,
+      "accuracy": 0.8430379746835444,
+      "anls": 0.9199643422978521,
+      "tokens": 825293,
+      "calls": 1627,
+      "delta_ci": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "100": {
+    "confidence": {
+      "queries": 790,
+      "veto": 0,
+      "fixes": 167,
+      "harms": 10,
+      "correct": 680,
+      "accuracy": 0.8607594936708861,
+      "anls": 0.9266772203932595,
+      "tokens": 1003887,
+      "calls": 1580,
+      "delta_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "equal_tokens": {
+      "queries": 790,
+      "veto": 0,
+      "fixes": 167,
+      "harms": 10,
+      "correct": 680,
+      "accuracy": 0.8607594936708861,
+      "anls": 0.9266772203932595,
+      "tokens": 1003887,
+      "calls": 1580,
+      "delta_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "v3": {
+      "queries": 790,
+      "veto": 10,
+      "fixes": 164,
+      "harms": 10,
+      "correct": 677,
+      "accuracy": 0.8569620253164557,
+      "anls": 0.9216842527420639,
+      "tokens": 1003887,
+      "calls": 1580,
+      "delta_ci": [
+        -0.01052666250606754,
+        0.0
+      ]
+    },
+    "evidence": {
+      "queries": 790,
+      "veto": 18,
+      "fixes": 160,
+      "harms": 6,
+      "correct": 677,
+      "accuracy": 0.8569620253164557,
+      "anls": 0.921983056906291,
+      "tokens": 1260449,
+      "calls": 2088,
+      "delta_ci": [
+        -0.01276609331268172,
+        0.004196098431722551
+      ]
+    },
+    "up": {
+      "queries": 790,
+      "veto": 19,
+      "fixes": 161,
+      "harms": 6,
+      "correct": 678,
+      "accuracy": 0.8582278481012658,
+      "anls": 0.9232771636434359,
+      "tokens": 1262156,
+      "calls": 1834,
+      "delta_ci": [
+        -0.009876882376882376,
+        0.004388759567584588
+      ]
+    },
+    "require_high": {
+      "queries": 790,
+      "veto": 69,
+      "fixes": 141,
+      "harms": 5,
+      "correct": 659,
+      "accuracy": 0.8341772151898734,
+      "anls": 0.8979704840771112,
+      "tokens": 1260449,
+      "calls": 2088,
+      "delta_ci": [
+        -0.04133333333333333,
+        -0.013273603703920774
+      ]
+    },
+    "blind": {
+      "queries": 790,
+      "veto": 0,
+      "fixes": 167,
+      "harms": 10,
+      "correct": 680,
+      "accuracy": 0.8607594936708861,
+      "anls": 0.9266772203932595,
+      "tokens": 1003887,
+      "calls": 1580,
+      "delta_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "visual": {
+      "queries": 790,
+      "veto": 0,
+      "fixes": 167,
+      "harms": 10,
+      "correct": 680,
+      "accuracy": 0.8607594936708861,
+      "anls": 0.9266772203932595,
+      "tokens": 1260449,
+      "calls": 2088,
+      "delta_ci": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

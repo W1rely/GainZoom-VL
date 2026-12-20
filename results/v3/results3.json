@@ -1,0 +1,450 @@
+{
+  "n": 2232,
+  "images": 1364,
+  "low": 1681,
+  "high": 1744,
+  "all_changes": [
+    124,
+    61
+  ],
+  "budgets": {
+    "10": {
+      "confidence": {
+        "queries": 223,
+        "accepted": 223,
+        "fix": 35,
+        "harm": 11,
+        "correct": 1705,
+        "accuracy": 0.7638888888888888,
+        "mean_tokens": 352.18772401433694,
+        "retention": 1.0,
+        "strict": false,
+        "relaxed": false
+      },
+      "v2": {
+        "queries": 223,
+        "accepted": 223,
+        "fix": 37,
+        "harm": 12,
+        "correct": 1706,
+        "accuracy": 0.764336917562724,
+        "mean_tokens": 352.14336917562724,
+        "retention": 1.0571428571428572,
+        "strict": false,
+        "relaxed": false
+      },
+      "risk": {
+        "queries": 223,
+        "accepted": 223,
+        "fix": 34,
+        "harm": 8,
+        "correct": 1707,
+        "accuracy": 0.7647849462365591,
+        "mean_tokens": 352.1666666666667,
+        "retention": 0.9714285714285714,
+        "strict": false,
+        "relaxed": true
+      },
+      "risk_gate": {
+        "queries": 223,
+        "accepted": 212,
+        "fix": 32,
+        "harm": 7,
+        "correct": 1706,
+        "accuracy": 0.764336917562724,
+        "mean_tokens": 352.1666666666667,
+        "retention": 0.9142857142857143,
+        "strict": false,
+        "relaxed": false
+      },
+      "gate_0.00": {
+        "queries": 223,
+        "accepted": 173,
+        "fix": 32,
+        "harm": 8,
+        "correct": 1705,
+        "accuracy": 0.7638888888888888,
+        "mean_tokens": 352.18772401433694,
+        "retention": 0.9142857142857143,
+        "strict": false,
+        "relaxed": false
+      },
+      "gate_0.04": {
+        "queries": 223,
+        "accepted": 197,
+        "fix": 33,
+        "harm": 9,
+        "correct": 1705,
+        "accuracy": 0.7638888888888888,
+        "mean_tokens": 352.18772401433694,
+        "retention": 0.9428571428571428,
+        "strict": false,
+        "relaxed": false
+      },
+      "gate_0.08": {
+        "queries": 223,
+        "accepted": 209,
+        "fix": 34,
+        "harm": 11,
+        "correct": 1704,
+        "accuracy": 0.7634408602150538,
+        "mean_tokens": 352.18772401433694,
+        "retention": 0.9714285714285714,
+        "strict": false,
+        "relaxed": false
+      },
+      "gate_0.12": {
+        "queries": 223,
+        "accepted": 211,
+        "fix": 34,
+        "harm": 11,
+        "correct": 1704,
+        "accuracy": 0.7634408602150538,
+        "mean_tokens": 352.18772401433694,
+        "retention": 0.9714285714285714,
+        "strict": false,
+        "relaxed": false
+      },
+      "gate_0.16": {
+        "queries": 223,
+        "accepted": 217,
+        "fix": 35,
+        "harm": 11,
+        "correct": 1705,
+        "accuracy": 0.7638888888888888,
+        "mean_tokens": 352.18772401433694,
+        "retention": 1.0,
+        "strict": false,
+        "relaxed": false
+      }
+    },
+    "25": {
+      "confidence": {
+        "queries": 558,
+        "accepted": 558,
+        "fix": 85,
+        "harm": 35,
+        "correct": 1731,
+        "accuracy": 0.7755376344086021,
+        "mean_tokens": 506.25582437275983,
+        "retention": 1.0,
+        "strict": false,
+        "relaxed": false,
+        "accuracy_delta_ci": [
+          0.0,
+          0.0
+        ],
+        "fix_delta_ci": [
+          0.0,
+          0.0
+        ],
+        "harm_delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "v2": {
+        "queries": 558,
+        "accepted": 558,
+        "fix": 73,
+        "harm": 31,
+        "correct": 1723,
+        "accuracy": 0.7719534050179212,
+        "mean_tokens": 506.15636200716847,
+        "retention": 0.8588235294117647,
+        "strict": false,
+        "relaxed": false,
+        "accuracy_delta_ci": [
+          -0.010318644270522483,
+          0.0027460583135945605
+        ],
+        "fix_delta_ci": [
+          -0.010921008860192464,
+          0.0
+        ],
+        "harm_delta_ci": [
+          -0.005762603172129831,
+          0.0018206852696133905
+        ]
+      },
+      "risk": {
+        "queries": 558,
+        "accepted": 558,
+        "fix": 70,
+        "harm": 27,
+        "correct": 1724,
+        "accuracy": 0.7724014336917563,
+        "mean_tokens": 506.19444444444446,
+        "retention": 0.8235294117647058,
+        "strict": false,
+        "relaxed": false,
+        "accuracy_delta_ci": [
+          -0.010249782947807297,
+          0.0036068530207394047
+        ],
+        "fix_delta_ci": [
+          -0.012675849682765675,
+          -0.00044882800009343147
+        ],
+        "harm_delta_ci": [
+          -0.007252946509519492,
+          0.0
+        ]
+      },
+      "risk_gate": {
+        "queries": 558,
+        "accepted": 523,
+        "fix": 64,
+        "harm": 24,
+        "correct": 1721,
+        "accuracy": 0.7710573476702509,
+        "mean_tokens": 506.19444444444446,
+        "retention": 0.7529411764705882,
+        "strict": false,
+        "relaxed": false,
+        "accuracy_delta_ci": [
+          -0.01173854697749603,
+          0.0026761819803746653
+        ],
+        "fix_delta_ci": [
+          -0.015688208147324793,
+          -0.003154467654967391
+        ],
+        "harm_delta_ci": [
+          -0.00891295425313852,
+          -0.0013380760761103135
+        ]
+      },
+      "gate_0.00": {
+        "queries": 558,
+        "accepted": 409,
+        "fix": 73,
+        "harm": 22,
+        "correct": 1732,
+        "accuracy": 0.7759856630824373,
+        "mean_tokens": 506.25582437275983,
+        "retention": 0.8588235294117647,
+        "strict": false,
+        "relaxed": false,
+        "accuracy_delta_ci": [
+          -0.004021447721179625,
+          0.004908632594992145
+        ],
+        "fix_delta_ci": [
+          -0.008547104710471048,
+          -0.0026454443745192653
+        ],
+        "harm_delta_ci": [
+          -0.009308820508825113,
+          -0.0027137042062415195
+        ]
+      },
+      "gate_0.04": {
+        "queries": 558,
+        "accepted": 473,
+        "fix": 76,
+        "harm": 25,
+        "correct": 1732,
+        "accuracy": 0.7759856630824373,
+        "mean_tokens": 506.25582437275983,
+        "retention": 0.8941176470588236,
+        "strict": false,
+        "relaxed": false,
+        "accuracy_delta_ci": [
+          -0.003562046671533415,
+          0.004424827729397062
+        ],
+        "fix_delta_ci": [
+          -0.006720430107526882,
+          -0.001774622892635315
+        ],
+        "harm_delta_ci": [
+          -0.007555555555555556,
+          -0.0017969451931716084
+        ]
+      },
+      "gate_0.08": {
+        "queries": 558,
+        "accepted": 516,
+        "fix": 79,
+        "harm": 31,
+        "correct": 1729,
+        "accuracy": 0.774641577060932,
+        "mean_tokens": 506.25582437275983,
+        "retention": 0.9294117647058824,
+        "strict": false,
+        "relaxed": false,
+        "accuracy_delta_ci": [
+          -0.0036281590676197884,
+          0.0017953522906003438
+        ],
+        "fix_delta_ci": [
+          -0.004966196031411029,
+          -0.0008896698255768876
+        ],
+        "harm_delta_ci": [
+          -0.0036117789319352936,
+          -0.000444247001332741
+        ]
+      },
+      "gate_0.12": {
+        "queries": 558,
+        "accepted": 533,
+        "fix": 80,
+        "harm": 32,
+        "correct": 1729,
+        "accuracy": 0.774641577060932,
+        "mean_tokens": 506.25582437275983,
+        "retention": 0.9411764705882353,
+        "strict": false,
+        "relaxed": false,
+        "accuracy_delta_ci": [
+          -0.0035666915764895283,
+          0.0013893250764044423
+        ],
+        "fix_delta_ci": [
+          -0.004472271914132379,
+          -0.0004484254682792209
+        ],
+        "harm_delta_ci": [
+          -0.003133393017009848,
+          0.0
+        ]
+      },
+      "gate_0.16": {
+        "queries": 558,
+        "accepted": 547,
+        "fix": 82,
+        "harm": 35,
+        "correct": 1728,
+        "accuracy": 0.7741935483870968,
+        "mean_tokens": 506.25582437275983,
+        "retention": 0.9647058823529412,
+        "strict": false,
+        "relaxed": false,
+        "accuracy_delta_ci": [
+          -0.0031376064545047063,
+          0.0
+        ],
+        "fix_delta_ci": [
+          -0.0031376064545047063,
+          0.0
+        ],
+        "harm_delta_ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "50": {
+      "confidence": {
+        "queries": 1116,
+        "accepted": 1116,
+        "fix": 118,
+        "harm": 59,
+        "correct": 1740,
+        "accuracy": 0.7795698924731183,
+        "mean_tokens": 762.9426523297491,
+        "retention": 1.0,
+        "strict": false,
+        "relaxed": false
+      },
+      "v2": {
+        "queries": 1116,
+        "accepted": 1116,
+        "fix": 104,
+        "harm": 44,
+        "correct": 1741,
+        "accuracy": 0.7800179211469535,
+        "mean_tokens": 762.7750896057348,
+        "retention": 0.8813559322033898,
+        "strict": false,
+        "relaxed": false
+      },
+      "risk": {
+        "queries": 1116,
+        "accepted": 1116,
+        "fix": 93,
+        "harm": 41,
+        "correct": 1733,
+        "accuracy": 0.7764336917562724,
+        "mean_tokens": 762.7764336917563,
+        "retention": 0.788135593220339,
+        "strict": false,
+        "relaxed": false
+      },
+      "risk_gate": {
+        "queries": 1116,
+        "accepted": 1059,
+        "fix": 86,
+        "harm": 35,
+        "correct": 1732,
+        "accuracy": 0.7759856630824373,
+        "mean_tokens": 762.7764336917563,
+        "retention": 0.7288135593220338,
+        "strict": false,
+        "relaxed": false
+      },
+      "gate_0.00": {
+        "queries": 1116,
+        "accepted": 702,
+        "fix": 91,
+        "harm": 27,
+        "correct": 1745,
+        "accuracy": 0.7818100358422939,
+        "mean_tokens": 762.9426523297491,
+        "retention": 0.7711864406779662,
+        "strict": false,
+        "relaxed": false
+      },
+      "gate_0.04": {
+        "queries": 1116,
+        "accepted": 957,
+        "fix": 103,
+        "harm": 37,
+        "correct": 1747,
+        "accuracy": 0.7827060931899642,
+        "mean_tokens": 762.9426523297491,
+        "retention": 0.8728813559322034,
+        "strict": false,
+        "relaxed": false
+      },
+      "gate_0.08": {
+        "queries": 1116,
+        "accepted": 1029,
+        "fix": 108,
+        "harm": 48,
+        "correct": 1741,
+        "accuracy": 0.7800179211469535,
+        "mean_tokens": 762.9426523297491,
+        "retention": 0.9152542372881356,
+        "strict": false,
+        "relaxed": false
+      },
+      "gate_0.12": {
+        "queries": 1116,
+        "accepted": 1062,
+        "fix": 111,
+        "harm": 52,
+        "correct": 1740,
+        "accuracy": 0.7795698924731183,
+        "mean_tokens": 762.9426523297491,
+        "retention": 0.940677966101695,
+        "strict": false,
+        "relaxed": false
+      },
+      "gate_0.16": {
+        "queries": 1116,
+        "accepted": 1091,
+        "fix": 113,
+        "harm": 57,
+        "correct": 1737,
+        "accuracy": 0.7782258064516129,
+        "mean_tokens": 762.9426523297491,
+        "retention": 0.9576271186440678,
+        "strict": false,
+        "relaxed": true
+      }
+    }
+  }
+}

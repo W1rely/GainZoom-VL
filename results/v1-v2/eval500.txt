@@ -1,0 +1,6 @@
+all {'n': 500, 'low': 0.716, 'high': 0.768, 'up': 0.712, 'fixes': 41, 'regressions': 15, 'high_only': 10, 'oracle': 0.798}
+validation {'n': 110, 'low': 0.6818181818181818, 'high': 0.7363636363636363, 'up': 0.6909090909090909, 'fixes': 8, 'regressions': 2, 'high_only': 1, 'oracle': 0.7545454545454545}
+second passes 27 random expected accuracy 0.6952066116034985
+uncertainty 79 110 0.7181818181818181 mean tokens 501.2181818181818
+router 76 110 0.6909090909090909 mean tokens 501.8818181818182
+oracle 83 110 0.7545454545454545 mean tokens 501.6636363636364

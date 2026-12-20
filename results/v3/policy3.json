@@ -1,0 +1,43 @@
+{
+  "cv": [
+    {
+      "weight": 1,
+      "fix": 191,
+      "harm": 86
+    },
+    {
+      "weight": 1.25,
+      "fix": 184,
+      "harm": 81
+    },
+    {
+      "weight": 1.5,
+      "fix": 172,
+      "harm": 77
+    },
+    {
+      "weight": 2,
+      "fix": 132,
+      "harm": 64
+    },
+    {
+      "weight": 3,
+      "fix": 72,
+      "harm": 34
+    },
+    {
+      "weight": 4,
+      "fix": 43,
+      "harm": 22
+    }
+  ],
+  "weight": 1,
+  "primary_tolerance": 0.08,
+  "grid": [
+    0,
+    0.04,
+    0.08,
+    0.12,
+    0.16
+  ]
+}
